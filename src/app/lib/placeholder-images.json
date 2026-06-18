@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "site-logo",
+      "description": "UYGUN.cu Organik Market Logo",
+      "imageUrl": "/images/logo.png",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "hero-campaign",
+      "description": "Anasayfa Büyük Banner",
+      "imageUrl": "/images/hero-banner.jpg",
+      "imageHint": "modern interior"
+    }
+  ]
+}

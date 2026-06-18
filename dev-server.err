@@ -1,0 +1,1111 @@
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\LENOVO\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\LENOVO\Desktop\uyguncuavm-main\package-lock.json
+
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'a0586d06904732ee6029b0a040a3ab61',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ The requested resource isn't a valid image for /images/products/temizlik/deterjan-6kg.png received null
+[Error [TimeoutError]: The operation was aborted due to timeout] {
+  code: 23,
+  INDEX_SIZE_ERR: 1,
+  DOMSTRING_SIZE_ERR: 2,
+  HIERARCHY_REQUEST_ERR: 3,
+  WRONG_DOCUMENT_ERR: 4,
+  INVALID_CHARACTER_ERR: 5,
+  NO_DATA_ALLOWED_ERR: 6,
+  NO_MODIFICATION_ALLOWED_ERR: 7,
+  NOT_FOUND_ERR: 8,
+  NOT_SUPPORTED_ERR: 9,
+  INUSE_ATTRIBUTE_ERR: 10,
+  INVALID_STATE_ERR: 11,
+  SYNTAX_ERR: 12,
+  INVALID_MODIFICATION_ERR: 13,
+  NAMESPACE_ERR: 14,
+  INVALID_ACCESS_ERR: 15,
+  VALIDATION_ERR: 16,
+  TYPE_MISMATCH_ERR: 17,
+  SECURITY_ERR: 18,
+  NETWORK_ERR: 19,
+  ABORT_ERR: 20,
+  URL_MISMATCH_ERR: 21,
+  QUOTA_EXCEEDED_ERR: 22,
+  TIMEOUT_ERR: 23,
+  INVALID_NODE_TYPE_ERR: 24,
+  DATA_CLONE_ERR: 25
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'fb36ea8ac7cc087a6ed52ca44768e9dc',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '0a963e62cfd22b52d0c2742b3d486844',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '6eed7732cf7a579165e9d188ef811c8a',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/temizlik/deterjan-6kg.png received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '5c00ea555509074db5e5c579db422c77',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '8e0f5294b754b9ba26d7943f4416d1ab',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '8e3f050625a21bcba4638c1f556851a9',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'dbf1c21154b07d4da28c225b5fe5db53',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/temizlik/deterjan-6kg.png received null
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '57c4ede96f23c2a96ba68ca61ffbf036',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'e26f6aa57d60a8107096ebdffa0783ef',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'c20ce2fb9300d4533c6874da2f83cb01',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/balkon/saksi.jpg received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '024ebecef9214aaf8129aaf4772de61e',
+  digest: '3813743946'
+}
+ ⨯ The requested resource isn't a valid image for /images/products/temizlik/deterjan-6kg.png received null
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '7659bf4a051d53c2fdbf3f1d4b342367',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '579af50751f50d0c3dda7c77f7bdf937',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '56c46faee45208df36fefd083a0b31d1',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '606109abfa3bbd30da9e9e81ada7211a',
+  digest: '3813743946'
+}
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1584949514490-73fc1a12b836?auto=format&fit=crop&w=1200&q=80 404
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'ee842434bc41d2c90e2af2b91e5f5558',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'e99a4998df7d8df11e7c3e51eb206c54',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'e07e0d74c9d07c66a497a71ad8b67f6b',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'a566c6c1ac0ba8f36720f6dc163b7dba',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '3fd9781075fc8d7d687440443294a85e',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'b17124a35582f48fbf875cb67011d334',
+  digest: '3813743946'
+}
+(node:17108) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 SIGTERM listeners added to [process]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17108) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 SIGINT listeners added to [process]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'a06367de80c6f74a743888a9b1d7508a',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'dd474f2ebec2cacf75748c2da3ef14d0',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'd96facafd3f2f83b37bf5e7a814530ca',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'dc6fa0b87b059403a045e80e55cf651d',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '676cfc3145311712aaeead11896e76cd',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'cfa4e3627105e2f2c943e4efecac46a9',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '5527589d2095ce92e5b069205a249b3e',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'b535a1c220b7c2e6780d27db1f19b68f',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'a5f9b512484f008090e082fac5fbbe3a',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '865c3f57ffd47355523348574c29c8d1',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'd5ef6efc87437f9f2325d4e3ebc72c9f',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '779d7c5ba658fb17d317ea057f9d7e15',
+  digest: '3813743946'
+}
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1584949514490-73fc1a12b836?auto=format&fit=crop&w=1200&q=80 404
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '9c7ea08ef9fc9012803d1bcb2dff12a8',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '02ad7453345c7594f5afb5865f0b773d',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '4f271e346669a5ee69cefc81dd49c9a5',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '8dfff6dc00cac8f53159da5135e49e08',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'e2d2d58e091d5d0465d4331cef160107',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '661bf5e46411a22d8492510d3583f3aa',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '5c08c004fc950a38e76eaa8ffd0fc3cd',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'c8c59bb2eb77474686e11b4a5a907c6e',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'fa0cfecd1a2859dd97c748efd49dbcb2',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '6174810f8dc8fcfc52b1e77c40b8633f',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: 'adb7c324da9e8c896e2f4c325f4d27d7',
+  digest: '3813743946'
+}
+ ⨯ Error [GenkitError]: FAILED_PRECONDITION: Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.
+For more details see https://genkit.dev/docs/plugins/google-genai/
+    at __TURBOPACK__module__evaluation__ (src\ai\genkit.ts:2:1)
+    at __TURBOPACK__module__evaluation__ (src\ai\flows\product-highlights-flow.ts:10:1)
+    at __TURBOPACK__module__evaluation__ (.next-internal\server\app\page\actions.js (server actions loader):1:1)
+    at __TURBOPACK__module__evaluation__ (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\chunks\ssr\[root-of-the-server]__a88e32cd._.js:325:448)
+    at Object.<anonymous> (C:\Users\LENOVO\Desktop\uyguncuavm-main\.next\server\app\page.js:38:3)
+  1 | import {genkit} from 'genkit';
+> 2 | import {googleAI} from '@genkit-ai/google-genai';
+    | ^
+  3 |
+  4 | export const ai = genkit({
+  5 |   plugins: [googleAI()], {
+  source: undefined,
+  status: 'FAILED_PRECONDITION',
+  detail: undefined,
+  code: 400,
+  originalMessage: 'Please pass in the API key or set the GEMINI_API_KEY or GOOGLE_API_KEY environment variable.\n' +
+    'For more details see https://genkit.dev/docs/plugins/google-genai/',
+  ignoreFailedSpan: true,
+  traceId: '946b7b08e46e4848f8875f11b7991156',
+  digest: '3813743946'
+}
